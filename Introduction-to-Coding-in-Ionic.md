@@ -3,11 +3,11 @@
 2. [Editing the Pages](#Pages)
     1. [Editing the Tabs](#Tabs)
     2. [HTML: Contact Page](#ContactHTML)
-    3. [HTML, CSS, TS: Hello World Button](#HelloButton)
+    3. [HTML, SCSS, TS: Hello World Button](#HelloButton)
     4. [TS: Modal Controller](#ModalController)
 
 ## <a name="Navigation"></a>Navigation
-The bulk of your coding is going to be editing the HTML, CSS, and TS files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
+The bulk of your coding is going to be editing the HTML, SCSS, and TS files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
 - .\app\app.module (covered in [future link]())
 - files in .\pages\about (covered in [future link]())
 - files in .\pages\contact
@@ -20,7 +20,7 @@ The purpose of this section is to understand how to navigate through the Ionic F
 To grasp page content editing within Ionic, we're going to go through four examples.
 1. The first one will be editing the tabs of our page, by changing the HTML and TS files.
 2. The second one will be editing the Contact Page content, by changing the HTML file.
-3. The third one will be editing the Home Page content, by changing the HTML, CSS, and TS files.
+3. The third one will be editing the Home Page content, by changing the HTML, SCSS, and TS files.
 4. The fourth one will be editing the Home Page content by changing the TS file and importing code. 
 
 ### <a name="Tabs"></a>Editing the Tabs
@@ -130,7 +130,7 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
 Now when you check back on the browser, you'll see something like this:  
 ![The content on the contact page has been replaced.](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/contact_page_html.PNG)
 
-### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
+### <a name="HelloButton"></a>HTML, SCSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
 
 We'll add a button to the Home page that calls a function to say hello!
@@ -151,12 +151,12 @@ Open up /pages/home/home.html. Delete the content between `<ion-title>...</ion-t
 ```
 >**Programming Notes**:  
 >`<button...>...</button>` = creates a button  
->`id="MainButton"` = sets the id of this button so that we can edit its CSS later  
+>`id="MainButton"` = sets the id of this button so that we can edit its SCSS later  
 >`(click)='sayHello()'` = calls the function `sayHello()` in the .ts file when the button is clicked  
 >`speak` = text of the button  
 
 Now we can edit the look of this button in /pages/home/home.scss. Edit as follows:
-```CSS
+```SCSS
 page-home {
 
 }
@@ -174,7 +174,7 @@ page-home {
 }
 ```
 >**Programming Notes**:  
-> Basic CSS! This guide is assuming you have very basic web development proficiency.  
+> Basic SCSS! This guide is assuming you have very basic web development proficiency -- you can use SCSS like CSS.  
 > `#mainButton` = edits everything with the id `mainButton`.  
 
 Finally, we can add click functionality to the button in /pages/home/home.ts. When you open up home.ts, you should see this:
