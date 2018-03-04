@@ -26,6 +26,6 @@ To start an app, you can use a couple of Ionic's pre-made templates, or start bl
 ## <a name="Run"></a>Running an App
 The cool thing about Ionic is its ability to let you preview your code in your browser and update it in real-time as you update your code. To see this, run `cd myApp` or change directory to wherever you've created your app, and then `ionic serve` to send your code to your browser.
 
-To preview your code as it is on a phone, right-click your browser and select "Inspect". On the top left of the window that just popped up, you should see a small tablet/phone icon. Click that, and above the content of your page you'll be able to select a tablet/phone type on the leftmost dropdown menu. (It might say "Responsive.")
-![]([[/images/inspect and preview as phone.png]])
+To preview your code as it is on a phone, right-click your browser and select "Inspect". On the top left of the window that just popped up, you should see a small tablet/phone icon. Click that, and above the content of your page you'll be able to select a tablet/phone type on the leftmost dropdown menu.  
+![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/inspect_and_preview_as_phone.PNG)
 Now you have the beginnings of an Ionic app!
