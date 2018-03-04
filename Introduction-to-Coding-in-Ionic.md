@@ -209,21 +209,28 @@ We're going to modify the `sayHello()` function of the Hello World button to cal
 
 To figure out how the ModalController plugin works, we first have to look it up in the [Ionic Documentation](https://ionicframework.com/docs/api/components/modal/ModalController/), which documents all their prebuilt code. You can use these steps to access other prebuilt utilities when you'd like.
 
-Since we'll be using the ModalController code in the `sayHello()` function in the home.ts file, we first need to import the code in that same file. To do this, add ` ` to the top of the file, so that the file looks like this (the order does not matter):
+Since we'll be using the ModalController code in the `sayHello()` function in the home.ts file, we first need to import the ModalController code in that same file. (And the NavController code, which the ModalController relies on.) To do this, add `import { ModalController, NavController } from 'ionic-angular';` to the top of the file, so that the file looks like this (the order does not matter):
 ```Typescript
-
+import { Component } from '@angular/core';
+import { ModalController, NavController } from 'ionic-angular';
+import { AboutPage } from '../about/about';
 ...
 ```
-We'll also be calling on the functions built into ModalController in `export class HomePage`, where our `sayHello()` function is, so we need to add them to `constructor( ... ) { ... }`, too:
+We'll also be calling on the functions built into ModalController in `export class HomePage` because that's where our `sayHello()` function is. So, we need to add them to `constructor( ... ) { ... }`, too:
 ```Typescript
 ...
+  constructor(public navCtrl: NavController, public modalCtrl: ModalController) {
 
+  }
 ...
 ```
 Now, delete everything within the `sayHello()` function, and replace it with this:
 ```Typescript
 ...
-
+  sayHello() {
+     let sayHello = this.modalCtrl.create(AboutPage);
+     sayHello.present();
+  }
 ...
 ```
 >**Programming notes:  
@@ -232,5 +239,5 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 >`this.modalCtrl.create(AboutPage);` = from `this`, access `modalCtrl`. From `modalCtrl`, access function `create()`. Input `AboutPage` to `create()`, and store all this into the variable `sayHello`.  
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
-Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page to this code and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
-[[/image/]]
+Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
+[[/image/about page modal.png]]
