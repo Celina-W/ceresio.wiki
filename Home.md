@@ -1,5 +1,5 @@
 # Ceresio Wiki
-This wiki is meant to be a guide documenting the development of the Ceresio app. It is written in a way that should be understandable for beginners with a little bit of HTML/CSS/JS/TS knowledge, as its creators are just starting out as well!
+This wiki is meant to be a guide documenting the development of the Ceresio app. It is written in a way that should be understandable for beginners with a little bit of HTML/CSS/JS/TS knowledge, as I am just starting out as well!
 ## What is Ceresio?
 Ceresio is a **hybrid android app** that uses barcode scanners and AR technology to identify and suggest ways to recycle or dispose of objects.
 
@@ -18,10 +18,10 @@ and this **software**:
 - the Chrome browser for previewing, debugging, and accessing our phone's console.
 
 ## What Will This Wiki Cover?
-Throughout this wiki, we will go through:
+Throughout this wiki, I will go through:
 - How to use the Ionic Framework
 - Basic hybrid app development
 - Importing plugins and using them
-- ...and more as we continue to work on our app!
+- ...and more as I continue to work on the app!
 
 If you're new to Ionic (which I hope you are) start with [Setting up Ionic Framework](https://github.com/Celina-W/Ceresio/wiki/Setting-up-Ionic-Framework).
