@@ -14,6 +14,7 @@ This guide is using this **hardware**:
 
 and this **software**:
 - the Windows command prompt.
+- Microsoft Visual Studio, but you can use any code editor of your choice.
 - the Chrome browser for previewing, debugging, and accessing our phone's console.
 
 ## What Will This Wiki Cover?
