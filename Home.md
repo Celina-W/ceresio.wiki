@@ -18,10 +18,10 @@ and this **software**:
 - the Chrome browser for previewing, debugging, and accessing our phone's console.
 
 ## What Will This Wiki Cover?
-Throughout this wiki, I will go through:
+Throughout this wiki, we will go through:
 - How to use the Ionic Framework
 - Basic hybrid app development
 - Importing plugins and using them
-- ...and more as I continue to work on the app!
+- ...and more as we continue to work on the app!
 
 If you're new to Ionic (which I hope you are) start with [Setting up Ionic Framework](https://github.com/Celina-W/Ceresio/wiki/Setting-up-Ionic-Framework).
