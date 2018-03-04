@@ -240,4 +240,4 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
 Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
-![Image](../blob/master/images/about_page_modal.png?raw=true)
+![Image](wiki_images/about_page_modal.png)
