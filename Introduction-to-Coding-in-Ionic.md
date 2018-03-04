@@ -88,23 +88,53 @@ We'll modify /pages/contact/contact.html as an example.
 
 When you open up the file, you'll see this:
 ```HTML
+<ion-header>
+  <ion-navbar>
+    <ion-title>
+      Contact
+    </ion-title>
+  </ion-navbar>
+</ion-header>
 
+<ion-content>
+  ...
+</ion-content>
 ```
 Delete all the content in between the `<ion-content>...</ion-content>` tags to replace the page's content with your own! Add your own contact information:
 ```HTML
+<ion-header>
+  <ion-navbar>
+    <ion-title>
+      Contact
+    </ion-title>
+  </ion-navbar>
+</ion-header>
 
+<ion-content>
+  <p>placeholder: put info about team here</p>
+</ion-content>
 ```
 Now when you check back on the browser, you'll see something like this:
-![The content on the contact page has been replaced.]([[/images/]])
+![The content on the contact page has been replaced.]([[/images/contact page html.png]])
 
 ### HTML, CSS, TS: Hello World on the Home Page
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
 
 We'll add a button to the Home page that calls a function to say hello!
 
-Open up /pages/home/home.html. Delete the content between `<ion-title>...</ion-title>` and replace with `Scan`, just so that the header of the page matches the tab name. Edit `<ion-content padding>...</ion-content>` as follows:
+Open up /pages/home/home.html. Delete the content between `<ion-title>...</ion-title>` and replace with `Scan`, just so that the header of the page matches the tab's label from before. Edit `<ion-content padding>...</ion-content>` as follows:
 ```HTML
+<ion-header>
+  <ion-navbar>
+    <ion-title>
+      Scan
+    </ion-title>
+  </ion-navbar>
+</ion-header>
 
+<ion-content padding>
+  <button id="mainButton" (click)='sayHello()' block>speak</button>
+</ion-content>
 ```
 >**Programming Notes**:  
 >`<button...>...</button>` = creates a button  
@@ -114,7 +144,21 @@ Open up /pages/home/home.html. Delete the content between `<ion-title>...</ion-t
 
 Now we can edit the look of this button in /pages/home/home.scss. Edit as follows:
 ```CSS
+page-home {
 
+}
+
+#mainButton {
+    padding: 20px 20px 20px 20px;
+    border-radius: 10px;
+    font-size: 50px;
+    color: white;
+    background-color: rgb(66, 134, 244);
+    position: relative;
+    top: 50%;
+    left: 50%;
+    margin: -25%;
+}
 ```
 >**Programming Notes**:  
 > Basic CSS! This guide is assuming you have very basic web development proficiency.  
@@ -122,11 +166,35 @@ Now we can edit the look of this button in /pages/home/home.scss. Edit as follow
 
 Finally, we can add click functionality to the button in /pages/home/home.ts. When you open up home.ts, you should see this:
 ```Typescript
+import { Component } from '@angular/core';
+import { AboutPage } from '../about/about';
 
+@Component({
+  selector: 'page-home',
+  templateUrl: 'home.html'
+})
+export class HomePage {
+
+  constructor(public navCtrl: NavController) {
+
+  }
+
+}
 ```
 Add the `sayHello()` function under the `constructor( ... ) { ... }` function and inside `export class HomePage { ... }`, so that it looks like this:
 ```Typescript
+...
+export class HomePage {
 
+  constructor(public navCtrl: NavController) {
+
+  }
+
+  sayHello() {
+    window.alert("Hello world!");
+  }
+
+}
 ```
 Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
-[[/image/]]
+[[/image/home page hello world.png]]
