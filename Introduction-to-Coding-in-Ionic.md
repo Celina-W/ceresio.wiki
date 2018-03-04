@@ -118,7 +118,7 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
 </ion-content>
 ```
 Now when you check back on the browser, you'll see something like this:
-![The content on the contact page has been replaced.]([[/images/contact page html.png]])
+![The content on the contact page has been replaced.]([[/images/contact page html]])
 
 ### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
@@ -200,7 +200,7 @@ export class HomePage {
 }
 ```
 Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
-[[/image/home page hello world.png]]
+[[/image/home page hello world]]
 
 ### <a name="ModalController"></a>TS: ModalController
 Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
@@ -240,4 +240,4 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
 Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
-[[/image/about page modal.png]]
+[[/image/about page modal]]
