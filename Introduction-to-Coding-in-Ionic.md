@@ -1,5 +1,9 @@
 ## Contents
-## Navigation
+1. [Navigation](Navigation)
+2. [Editing the Tabs](Tabs)
+3. [Editing the Pages](Pages)
+
+## <a name="Navigation"></a>Navigation
 The bulk of your coding is going to be editing the files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
 - .\app\app.module (covered in [link]())
 - all files in .\pages\about (covered in [link]())
@@ -7,7 +11,7 @@ The bulk of your coding is going to be editing the files in the **src** folder, 
 - all files in .\pages\home
 - all files in .\tabs
 
-## Editing the Tabs
+## <a name="Tabs"></a>Editing the Tabs
 The first thing we're going to do is edit the order of the tabs and rename one of them.
 
 In the **src** folder, navigate to pages\tabs and open up tabs.ts.
@@ -64,4 +68,6 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
-![The about and home tabs switched.]([[images/switch tabs.png]])
+![The about and home tabs switched.]([[/images/switch tabs.png]])
+
+## <a name="Pages"></a>Editing the Pages
