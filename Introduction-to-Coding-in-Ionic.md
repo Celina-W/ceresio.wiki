@@ -71,7 +71,7 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
-![The about and home tabs switched.]([[/images/switch tabs.png]])
+![The about and home tabs switched.](images/switch_tabs.png)
 
 If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
 ```HTML
@@ -118,7 +118,7 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
 </ion-content>
 ```
 Now when you check back on the browser, you'll see something like this:
-![The content on the contact page has been replaced.]([[/images/contact page html]])
+![The content on the contact page has been replaced.](images/contact_page_html.png)
 
 ### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
@@ -200,7 +200,7 @@ export class HomePage {
 }
 ```
 Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
-[[/image/home page hello world]]
+![](image/home_page_hello_world.png)
 
 ### <a name="ModalController"></a>TS: ModalController
 Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
