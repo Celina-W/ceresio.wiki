@@ -70,4 +70,63 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
 Now when you check back on your browser, the content and tab labels should have both switched.
 ![The about and home tabs switched.]([[/images/switch tabs.png]])
 
-## <a name="Pages"></a>Editing the Pages
+If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
+```HTML
+<ion-tabs selectedIndex="1">
+  ...
+```
+>**Programming Notes**:  
+>The index starts at 0 for tab1 and goes up.
+
+Now your app will start at the Home page, the middle tab.
+
+## <a name="Pages"></a>Editing Pages
+### HTML: Contact Page
+To edit what's displayed on a page, edit its .html file.
+
+We'll modify /pages/contact/contact.html as an example.
+
+When you open up the file, you'll see this:
+```HTML
+
+```
+Delete all the content in between the `<ion-content>...</ion-content>` tags to replace the page's content with your own! Add your own contact information:
+```HTML
+
+```
+Now when you check back on the browser, you'll see something like this:
+![The content on the contact page has been replaced.]([[/images/]])
+
+### HTML, CSS, TS: Hello World on the Home Page
+To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
+
+We'll add a button to the Home page that calls a function to say hello!
+
+Open up /pages/home/home.html. Delete the content between `<ion-title>...</ion-title>` and replace with `Scan`, just so that the header of the page matches the tab name. Edit `<ion-content padding>...</ion-content>` as follows:
+```HTML
+
+```
+>**Programming Notes**:  
+>`<button...>...</button>` = creates a button  
+>`id="MainButton"` = sets the id of this button so that we can edit its CSS later  
+>`(click)='sayHello()'` = calls the function `sayHello()` in the .ts file when the button is clicked  
+>`speak` = text of the button  
+
+Now we can edit the look of this button in /pages/home/home.scss. Edit as follows:
+```CSS
+
+```
+>**Programming Notes**:  
+> Basic CSS! This guide is assuming you have very basic web development proficiency.  
+> `#mainButton` = edits everything with the id `mainButton`.  
+
+Finally, we can add click functionality to the button in /pages/home/home.ts. When you open up home.ts, you should see this:
+```Typescript
+
+```
+Add the `sayHello()` function under the `constructor( ... ) { ... }` function and inside `export class HomePage { ... }`, so that it looks like this:
+```Typescript
+
+```
+Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
+[[/image/]]
