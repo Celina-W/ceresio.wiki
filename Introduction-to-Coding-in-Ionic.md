@@ -1,21 +1,32 @@
 ## Contents
 1. [Navigation](#Navigation)
-2. [Editing the Tabs](#Tabs)
-3. [Editing the Pages](#Pages)
-    1. [HTML: Contact Page](#ContactHTML)
-    2. [HTML, CSS, TS: Hello World Button](#HelloButton)
-    3. [TS: Modal Controller](#ModalController)
+2. [Editing the Pages](#Pages)
+    1. [Editing the Tabs](#Tabs)
+    2. [HTML: Contact Page](#ContactHTML)
+    3. [HTML, CSS, TS: Hello World Button](#HelloButton)
+    4. [TS: Modal Controller](#ModalController)
 
 ## <a name="Navigation"></a>Navigation
-The bulk of your coding is going to be editing the files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
+The bulk of your coding is going to be editing the HTML, CSS, and TS files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
 - .\app\app.module (covered in [future link]())
 - files in .\pages\about (covered in [future link]())
 - files in .\pages\contact
 - files in .\pages\home
 - files in .\tabs
 
-## <a name="Tabs"></a>Editing the Tabs
-The first thing we're going to do is edit the order of the tabs and rename one of them.
+## <a name="Pages"></a>Editing Pages
+The purpose of this section is to understand how to navigate through the Ionic Framework and work with the real-time browser updates. We won't go too in-depth into coding, so hopefully you have some experience with web development using these languages.
+
+To grasp page content editing within Ionic, we're going to go through four examples.
+1. The first one will be editing the tabs of our page, by changing the HTML and TS files.
+2. The second one will be editing the Contact Page content, by changing the HTML file.
+3. The third one will be editing the Home Page content, by changing the HTML, CSS, and TS files.
+4. The fourth one will be editing the Home Page content by changing the TS file and importing code. 
+
+### <a name="Tabs"></a>Editing the Tabs
+The template we've chosen to use is the "Tabs" template, which means that if you look at the bottom of your app in your browser, you'll see a row of three tabs. They are labeled, from left to right: "Home," "About," and "Contact."
+
+The first thing we're going to do is edit the order of the tabs and rename one of them by editing the Typescript and HTML files associated with the tabs.
 
 In the **src** folder, navigate to pages\tabs and open up tabs.ts.
 
@@ -55,7 +66,7 @@ We want the 2nd tab in the center to be the Home page instead of the About page,
 ```
 If you check back on your browser, the content of each tab should have switched!
 
-Now, we need to change the labels on each tag to match the new content. Open up tabs.html. Your code should look like this:
+Now, we need to change the pictures on each tag so they match the new content. Open up tabs.html. Your code should look like this:
 ```HTML
 <ion-tabs>
   <ion-tab [root]="tab1Root" tabTitle="Home" tabIcon="home"</ion-tab>
@@ -73,18 +84,16 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
 Now when you check back on your browser, the content and tab labels should have both switched.  
 ![The about and home tabs switched.](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/switch_tabs.PNG)
 
-If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
+If we want our app to start on the new Home tab instead of the About tab, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
 ```HTML
 <ion-tabs selectedIndex="1">
   ...
 ```
 >**Programming Notes**:  
->The index starts at 0 for tab1 and goes up.
+>The index starts at 0 for Tab 1 and goes up.
 
 Now your app will start at the Home page, the middle tab.
 
-## <a name="Pages"></a>Editing Pages
-To grasp page content editing within Ionic, we're going to go through three examples.
 ### <a name="ContactHTML"></a>HTML: Contact Page
 To edit what's displayed on a page, edit its .html file.
 
