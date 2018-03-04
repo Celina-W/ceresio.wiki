@@ -23,4 +23,4 @@ Throughout this wiki, we will go through:
 - Importing plugins and using them
 - ...and more as we continue to work on our app!
 
-If you're new to Ionic (which I hope you are) start with Setting up Ionic Framework.
+If you're new to Ionic (which I hope you are) start with [Setting up Ionic Framework](https://github.com/Celina-W/Ceresio/wiki/Setting-up-Ionic-Framework).
