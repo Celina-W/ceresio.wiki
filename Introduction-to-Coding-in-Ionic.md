@@ -71,7 +71,7 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
-![The about and home tabs switched.](https://github.com/Celina-W/Ceresio/wiki/switch_tabs.png)
+![The about and home tabs switched.](images/switch_tabs.png?raw=true)
 
 If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
 ```HTML
