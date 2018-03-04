@@ -204,7 +204,7 @@ Now when you look back at your browser, you should have a button that activates 
 ![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/home_page_hello_world.PNG)
 
 ### <a name="ModalController"></a>TS: ModalController
-Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
+Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of those prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen something similar pop up on mobile apps before.
 
 We're going to modify the `sayHello()` function of the Hello World button to call up a Modal that links to the About page instead of `window.alert`, since `window.alert` isn't used very much in mobile apps.
 
