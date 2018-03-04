@@ -70,8 +70,8 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
   <ion-tab [root]="tab2Root" tabTitle="Scan" tabIcon="home"></ion-tab>
   ...
 ```
-Now when you check back on your browser, the content and tab labels should have both switched.
-![The about and home tabs switched.](images/switch_tabs.png?raw=true)
+Now when you check back on your browser, the content and tab labels should have both switched.  
+![The about and home tabs switched.](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/switch_tabs.PNG)
 
 If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
 ```HTML
@@ -117,8 +117,8 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
   <p>placeholder: put info about team here</p>
 </ion-content>
 ```
-Now when you check back on the browser, you'll see something like this:
-![The content on the contact page has been replaced.](https://github.com/Celina-W/Ceresio/wiki/contact_page_html.png)
+Now when you check back on the browser, you'll see something like this:  
+![The content on the contact page has been replaced.](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/contact_page_html.PNG)
 
 ### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
@@ -199,8 +199,8 @@ export class HomePage {
 
 }
 ```
-Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
-![](https://github.com/Celina-W/Ceresio/wiki/home_page_hello_world.png)
+Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.  
+![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/home_page_hello_world.PNG)
 
 ### <a name="ModalController"></a>TS: ModalController
 Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
@@ -239,5 +239,5 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 >`this.modalCtrl.create(AboutPage);` = from `this`, access `modalCtrl`. From `modalCtrl`, access function `create()`. Input `AboutPage` to `create()`, and store all this into the variable `sayHello`.  
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
-Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
-![Image](wiki_images/about_page_modal.png)
+Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)  
+![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/about_page_modal.PNG)
