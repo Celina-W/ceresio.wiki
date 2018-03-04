@@ -1,3 +1,12 @@
 ## Contents
 ## Navigation
-## Hello World
+The bulk of your coding is going to be editing the files in the **src** folder. The files we're going to be editing in the **src** folder are:
+- .\app\app.module (covered in [link]())
+- all files in .\pages\about (covered in [link]())
+- all files in .\pages\contact (covered in [link]())
+- all files in .\pages\home
+- all files in .\tabs
+
+## Editing the Tabs
+The first thing we're going to do is edit the order of the tabs and rename one of them.
+
