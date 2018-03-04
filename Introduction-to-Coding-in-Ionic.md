@@ -5,6 +5,7 @@
     2. [HTML: Contact Page](#ContactHTML)
     3. [HTML, SCSS, TS: Hello World Button](#HelloButton)
     4. [TS: Modal Controller](#ModalController)
+3. [Renaming and Configuring](#Config)
 
 ## <a name="Navigation"></a>Navigation
 The bulk of your coding is going to be editing the HTML, SCSS, and TS files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
@@ -251,3 +252,25 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 
 Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)  
 ![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/dde0e62fcc9d8176622a684c31d3f4520b8779df/about_page_modal.PNG)
+
+## <a name="Config"></a>Renaming and Configuring
+Let's change the name from **myApp** to something more creative.
+
+Navigate to the root directory and open up config.xml. This file contains a lot important background information for your app. At the very top, you'll see some text like this:
+```XML
+
+```
+1. Change the text within the `<name>` tag to your new app name. I'll change it to `Ceresio`.
+2. Change the text in the `<description>` tag to what your app is going to do.
+3. Change any of the attributes/elements in the `<author>` tag to be all about you!
+Now your code should look something like this:
+```XML
+
+```
+There are also other parts of the config.xml file that are important to note.
+1. If you look at the second line of your config.xml file, you'll see an attribute in the `<widget>` tag that says `version="0.0.1"`. Once you start pushing out versions of your app, you can start incrementing this as you go. For now, we'll be keeping it at 0.0.1, since we've barely started.
+2. Further down, by lines 22 and 43, you'll see tags called `<icon>` within `<platform>` tags with a lot of `src` and `density`/`height`/`width` attributes. These control the look of your app icon depending on what platform your app is running on among other factors. If you'd like a single icon for all platforms and situations, use
+```XML
+<icon src="resources/....png"/>
+```
+Make sure that the picture you're going to use is in the resources directory!
