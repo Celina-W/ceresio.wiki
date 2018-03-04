@@ -44,21 +44,24 @@ We want the 2nd tab in the center to be the Home page instead of the About page,
   ...
   tab1Root = AboutPage;
   tab2Root = HomePage;
-  tab3Root = ContactPage;
   ...
 ```
 If you check back on your browser, the content of each tab should have switched!
 
 Now, we need to change the labels on each tag to match the new content. Open up tabs.html. Your code should look like this:
 ```HTML
-
+<ion-tabs>
+  <ion-tab [root]="tab1Root" tabTitle="Home" tabIcon="home"</ion-tab>
+  <ion-tab [root]="tab2Root" tabTitle="About" tabIcon="information-circle"></ion-tab>
+  <ion-tab [root]="tab3Root" tabTitle="Contact" tabIcon="contacts"></ion-tab>
+</ion-tabs>
 ```
 Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"information-circle"`. Change the `tabTitle` of the second tab to `Scan` -- since we'll be using this tab to house the barcode scanner later -- and the `tabIcon` to `"home"`. It'll look like this:
 ```HTML
   ...
-  
+  <ion-tab [root]="tab1Root" tabTitle="About" tabIcon="information-circle"></ion-tab>
+  <ion-tab [root]="tab2Root" tabTitle="Scan" tabIcon="home"></ion-tab>
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
-
-INSERT PIC
+![The about and home tabs switched.]([[images/switch tabs.png]])
