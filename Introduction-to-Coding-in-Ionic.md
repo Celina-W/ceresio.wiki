@@ -235,7 +235,7 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 ```
 >**Programming notes:  
 >`let sayHello` = creating a variable called `sayHello`  
->`this' = looking at the object `this`, which refers to `export class HomePage`  
+>`this` = looking at the object `this`, which refers to `export class HomePage`  
 >`this.modalCtrl.create(AboutPage);` = from `this`, access `modalCtrl`. From `modalCtrl`, access function `create()`. Input `AboutPage` to `create()`, and store all this into the variable `sayHello`.  
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
