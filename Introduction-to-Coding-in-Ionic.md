@@ -12,6 +12,24 @@ The first thing we're going to do is edit the order of the tabs and rename one o
 1. In the **src** folder, navigate to *pages\tabs* and open up tabs.ts and tabs.html.
 2. In tabs.ts, you'll see this code:
 ```Typescript
+import { Component } from '@angular/core';
 
+import { AboutPage } from '../about/about';
+import { ContactPage } from '../contact/contact';
+import { HomePage } from '../home/home';
+
+@Component({
+  templateUrl: 'tabs.html'
+})
+export class TabsPage {
+
+  tab1Root = AboutPage;
+  tab2Root = HomePage;
+  tab3Root = ContactPage;
+
+  constructor() {
+
+  }
+}
 ```
 
