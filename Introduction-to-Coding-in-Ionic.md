@@ -8,11 +8,11 @@
 
 ## <a name="Navigation"></a>Navigation
 The bulk of your coding is going to be editing the files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
-- .\app\app.module (covered in [link]())
-- all files in .\pages\about (covered in [link]())
-- all files in .\pages\contact (covered in [link]())
-- all files in .\pages\home
-- all files in .\tabs
+- .\app\app.module (covered in [future link]())
+- files in .\pages\about (covered in [future link]())
+- files in .\pages\contact
+- files in .\pages\home
+- files in .\tabs
 
 ## <a name="Tabs"></a>Editing the Tabs
 The first thing we're going to do is edit the order of the tabs and rename one of them.
@@ -84,6 +84,7 @@ If we want our app to start on the new Home tab instead of the About page, we ju
 Now your app will start at the Home page, the middle tab.
 
 ## <a name="Pages"></a>Editing Pages
+To grasp page content editing within Ionic, we're going to go through three examples.
 ### <a name="ContactHTML"></a>HTML: Contact Page
 To edit what's displayed on a page, edit its .html file.
 
