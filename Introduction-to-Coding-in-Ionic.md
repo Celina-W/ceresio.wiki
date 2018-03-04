@@ -71,7 +71,7 @@ Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"info
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
-![The about and home tabs switched.](images/switch_tabs.png)
+![The about and home tabs switched.](https://github.com/Celina-W/Ceresio/wiki/switch_tabs.png)
 
 If we want our app to start on the new Home tab instead of the About page, we just add the `selectedIndex` property to the `<ion-tabs>` tag in the HTML file:
 ```HTML
@@ -118,7 +118,7 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
 </ion-content>
 ```
 Now when you check back on the browser, you'll see something like this:
-![The content on the contact page has been replaced.](images/contact_page_html.png)
+![The content on the contact page has been replaced.](https://github.com/Celina-W/Ceresio/wiki/contact_page_html.png)
 
 ### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
@@ -200,7 +200,7 @@ export class HomePage {
 }
 ```
 Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
-![](image/home_page_hello_world.png)
+![](https://github.com/Celina-W/Ceresio/wiki/home_page_hello_world.png)
 
 ### <a name="ModalController"></a>TS: ModalController
 Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
@@ -240,4 +240,4 @@ Now, delete everything within the `sayHello()` function, and replace it with thi
 >`sayHello.present()` = launches the Modal with the AboutPage content  
 
 Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page instead of the About page and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
-![](image/about_page_modal.png)
+![](https://github.com/Celina-W/Ceresio/wiki/about_page_modal.png)
