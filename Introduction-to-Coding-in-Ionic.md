@@ -2,6 +2,9 @@
 1. [Navigation](#Navigation)
 2. [Editing the Tabs](#Tabs)
 3. [Editing the Pages](#Pages)
+    1. [HTML: Contact Page](#ContactHTML)
+    2. [HTML, CSS, TS: Hello World Button](#HelloButton)
+    3. [TS: Modal Controller](#ModalController)
 
 ## <a name="Navigation"></a>Navigation
 The bulk of your coding is going to be editing the files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
@@ -81,7 +84,7 @@ If we want our app to start on the new Home tab instead of the About page, we ju
 Now your app will start at the Home page, the middle tab.
 
 ## <a name="Pages"></a>Editing Pages
-### HTML: Contact Page
+### <a name="ContactHTML"></a>HTML: Contact Page
 To edit what's displayed on a page, edit its .html file.
 
 We'll modify /pages/contact/contact.html as an example.
@@ -117,7 +120,7 @@ Delete all the content in between the `<ion-content>...</ion-content>` tags to r
 Now when you check back on the browser, you'll see something like this:
 ![The content on the contact page has been replaced.]([[/images/contact page html.png]])
 
-### HTML, CSS, TS: Hello World on the Home Page
+### <a name="HelloButton"></a>HTML, CSS, TS: Hello World Button
 To edit what's on a page, what it looks like, and add functionality, edit its .html, .scss, and .ts files.
 
 We'll add a button to the Home page that calls a function to say hello!
@@ -175,7 +178,7 @@ import { AboutPage } from '../about/about';
 })
 export class HomePage {
 
-  constructor(public navCtrl: NavController) {
+  constructor() {
 
   }
 
@@ -186,7 +189,7 @@ Add the `sayHello()` function under the `constructor( ... ) { ... }` function an
 ...
 export class HomePage {
 
-  constructor(public navCtrl: NavController) {
+  constructor() {
 
   }
 
@@ -198,3 +201,36 @@ export class HomePage {
 ```
 Now when you look back at your browser, you should have a button that activates an alert that says "Hello world!" when pressed.
 [[/image/home page hello world.png]]
+
+### <a name="ModalController"></a>TS: ModalController
+Most apps in Ionic reuse Ionic's prebuilt code to access common mobile operations. One of these prebuilt operations is the ModalController. A Modal is a content pane or popup that goes over the entirety of the page you're on, and you've probably seen some pop up on other mobile apps you've used.
+
+We're going to modify the `sayHello()` function of the Hello World button to call up a Modal that links to the About page instead of `window.alert`, since `window.alert` isn't used very much in mobile apps.
+
+To figure out how the ModalController plugin works, we first have to look it up in the [Ionic Documentation](https://ionicframework.com/docs/api/components/modal/ModalController/), which documents all their prebuilt code. You can use these steps to access other prebuilt utilities when you'd like.
+
+Since we'll be using the ModalController code in the `sayHello()` function in the home.ts file, we first need to import the code in that same file. To do this, add ` ` to the top of the file, so that the file looks like this (the order does not matter):
+```Typescript
+
+...
+```
+We'll also be calling on the functions built into ModalController in `export class HomePage`, where our `sayHello()` function is, so we need to add them to `constructor( ... ) { ... }`, too:
+```Typescript
+...
+
+...
+```
+Now, delete everything within the `sayHello()` function, and replace it with this:
+```Typescript
+...
+
+...
+```
+>**Programming notes:  
+>`let sayHello` = creating a variable called `sayHello`  
+>`this' = looking at the object `this`, which refers to `export class HomePage`  
+>`this.modalCtrl.create(AboutPage);` = from `this`, access `modalCtrl`. From `modalCtrl`, access function `create()`. Input `AboutPage` to `create()`, and store all this into the variable `sayHello`.  
+>`sayHello.present()` = launches the Modal with the AboutPage content  
+
+Now when you press the speak button, a Modal should pop up with the content of the About page! (Note: if you create a separate page with "Hello world!" in it, you can link that page to this code and have the button say "Hello world!" like it's supposed to. Linking the About Page was just easier.)
+[[/image/]]
