@@ -9,8 +9,10 @@ The bulk of your coding is going to be editing the files in the **src** folder, 
 
 ## Editing the Tabs
 The first thing we're going to do is edit the order of the tabs and rename one of them.
-1. In the **src** folder, navigate to pages\tabs and open up tabs.ts.
-2. In tabs.ts, you'll see this code:
+
+In the **src** folder, navigate to pages\tabs and open up tabs.ts.
+
+In tabs.ts, you'll see this code:
 ```Typescript
 import { Component } from '@angular/core';
 
@@ -36,6 +38,7 @@ export class TabsPage {
 > `import { ... } from '...';` = adding pre-written code so you can use it later in your program  
 > `@Component({ ... })` = defines what HTML markup to use: for example, the template is going to be tabs here  
 > `tab1Root = HomePage;` = assigning a variable  
+
 We want the 2nd tab in the center to be the Home page instead of the About page, so switch the values of the variables `tab1Root` and `tab2Root` so the code looks like this:
 ```Typescript
   ...
@@ -45,14 +48,17 @@ We want the 2nd tab in the center to be the Home page instead of the About page,
   ...
 ```
 If you check back on your browser, the content of each tab should have switched!
-3. Now, we need to change the labels on each tag to match the new content. Open up tabs.html. Your code should look like this:
+
+Now, we need to change the labels on each tag to match the new content. Open up tabs.html. Your code should look like this:
 ```HTML
 
 ```
-Change the `tabTitle` of the first tab to be `About` and the tabIcon to `"information-circle"`. Change the `tabTitle` of the second tab to `Scan` -- since we'll be using this tab to house the barcode scanner later -- and the `tabIcon` to `"home"`. It'll look like this:
+Change the `tabTitle` of the first tab to be `About` and the `tabIcon` to `"information-circle"`. Change the `tabTitle` of the second tab to `Scan` -- since we'll be using this tab to house the barcode scanner later -- and the `tabIcon` to `"home"`. It'll look like this:
 ```HTML
   ...
   
   ...
 ```
 Now when you check back on your browser, the content and tab labels should have both switched.
+
+INSERT PIC
