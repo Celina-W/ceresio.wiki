@@ -276,7 +276,7 @@ Now your code should look something like this:
     <author href="https://github.com/Celina-W/Ceresio">Ceresio Github</author>
 ```
 There are also other parts of the config.xml file that are important to note.
-1. If you look at the second line of your config.xml file, you'll see an attribute in the `<widget>` tag that says `version="0.0.1"`. Once you start pushing out versions of your app, you can start incrementing this as you go. For now, we'll be keeping it at 0.0.1, since we've barely started.
+1. If you look at the second line of your config.xml file, you'll see an attribute in the `<widget>` tag that says `version="0.0.1"`. Once you start releasing versions of your app, you can start incrementing this as you go. For now, we'll be keeping it at 0.0.1, since we've barely started.
 2. Further down, by lines 22 and 43, you'll see tags called `<icon>` within `<platform>` tags with a lot of `src` and `density`/`height`/`width` attributes. 
 ```XML
 ...
