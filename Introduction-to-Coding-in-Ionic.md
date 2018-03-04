@@ -1,7 +1,7 @@
 ## Contents
-1. [Navigation](Navigation)
-2. [Editing the Tabs](Tabs)
-3. [Editing the Pages](Pages)
+1. [Navigation](#Navigation)
+2. [Editing the Tabs](#Tabs)
+3. [Editing the Pages](#Pages)
 
 ## <a name="Navigation"></a>Navigation
 The bulk of your coding is going to be editing the files in the **src** folder, inside your **myApp** folder. The files we're going to be editing in the **src** folder are:
