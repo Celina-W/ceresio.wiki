@@ -258,18 +258,45 @@ Let's change the name from **myApp** to something more creative.
 
 Navigate to the root directory and open up config.xml. This file contains a lot important background information for your app. At the very top, you'll see some text like this:
 ```XML
-
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="io.ionic.starter" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>MyApp</name>
+    <description>An awesome Ionic/Cordova app.</description>
+    <author email="hi@ionicframework" href="http://ionicframework.com/">Ionic Framework Team</author>
 ```
 1. Change the text within the `<name>` tag to your new app name. I'll change it to `Ceresio`.
 2. Change the text in the `<description>` tag to what your app is going to do.
 3. Change any of the attributes/elements in the `<author>` tag to be all about you!
 Now your code should look something like this:
 ```XML
-
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="io.ionic.starter" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>Ceresio</name>
+    <description>An android AR app that identifies trash through barcodes and encourages better recycling.</description>
+    <author href="https://github.com/Celina-W/Ceresio">Ceresio Github</author>
 ```
 There are also other parts of the config.xml file that are important to note.
 1. If you look at the second line of your config.xml file, you'll see an attribute in the `<widget>` tag that says `version="0.0.1"`. Once you start pushing out versions of your app, you can start incrementing this as you go. For now, we'll be keeping it at 0.0.1, since we've barely started.
-2. Further down, by lines 22 and 43, you'll see tags called `<icon>` within `<platform>` tags with a lot of `src` and `density`/`height`/`width` attributes. These control the look of your app icon depending on what platform your app is running on among other factors. If you'd like a single icon for all platforms and situations, use
+2. Further down, by lines 22 and 43, you'll see tags called `<icon>` within `<platform>` tags with a lot of `src` and `density`/`height`/`width` attributes. 
+```XML
+...
+    <platform name="android">
+        <allow-intent href="market:*" />
+        <icon density="ldpi" src="resources/android/icon/drawable-ldpi-icon.png" />
+        <icon density="mdpi" src="resources/android/icon/drawable-mdpi-icon.png" />
+        <icon density="hdpi" src="resources/android/icon/drawable-hdpi-icon.png" />
+        <icon density="xhdpi" src="resources/android/icon/drawable-xhdpi-icon.png" />
+...
+    <platform name="ios">
+        <allow-intent href="itms:*" />
+        <allow-intent href="itms-apps:*" />
+        <icon height="57" src="resources/ios/icon/icon.png" width="57" />
+        <icon height="114" src="resources/ios/icon/icon@2x.png" width="114" />
+        <icon height="40" src="resources/ios/icon/icon-40.png" width="40" />
+        <icon height="80" src="resources/ios/icon/icon-40@2x.png" width="80" />
+...
+```
+These control the look of your app icon depending on what platform your app is running on among other factors. If you'd like a single icon for all platforms and situations, use
 ```XML
 <icon src="resources/....png"/>
 ```
