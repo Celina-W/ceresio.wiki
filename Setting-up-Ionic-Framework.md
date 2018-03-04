@@ -8,9 +8,9 @@ For this section, we are going to be following Ionic's guide to [getting started
 The first step is all about installing a lot of different software.
 
 - To install Ionic, you first need [Node.js](nodejs.org/en/). Hop over there and install the 'Recommended For Most Users'.
-- Because we'll be working in **Android**, we need:
-    - Download [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) -- *not 9*, because it will not work with Cordova.
-    - Download [Android Studio](https://developer.android.com/studio/index.html). *Note: This one will take a very long time!*
+- Because we are working in **Android**, we need:
+    - [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) -- *not 9*, because it will not work with Cordova.
+    - [Android Studio](https://developer.android.com/studio/index.html). *Note: This one will take a very long time to download!*
 
 Once you have all this installed, boot up Command Prompt or your favorite terminal. Run `npm install -g cordova ionic`.
 
