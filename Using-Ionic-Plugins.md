@@ -83,7 +83,7 @@ In the home.html page, change the click function for the button to `scanBarcode(
 ```HTML
     <button id="scanButton" (click)='scanBarcode()' block>Scan</button>
 ```
-Now you can tap the scan button to activate a barcode scanner that'll send barcode information to your console.
+Now you can tap the scan button to activate a barcode scanner that'll send barcode information to your console.  
 ![](https://gist.github.com/Celina-W/f1ae9b7d8c5f2415e6391fc6f64c8586/raw/a2905fce6db99c375b981d4cc5e7b35a439809f1/barcode_scanner_working.png)
 
 ## <a name="MapsAPI"></a>Google Maps API Plugin
