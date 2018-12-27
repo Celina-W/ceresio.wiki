@@ -7,6 +7,8 @@ Ceresio is a **hybrid android app** that uses barcode scanners and AR technology
 
 Ceresio is being developed in the *Ionic Framework*, an open source SDK for hybrid mobile app development. The Ionic Framework is built on *AngularJS* -- a framework for developing front-end web-apps in Javascript, and *Apache Cordova* -- a framework for developing mobile web-apps. The benefit of these tools is that there's a variety of **plugins** already available and coded for use, so it's a good place to start app development for someone with a little bit of web development experience.
 
+Note: This app is *not* meant to be functional! It is an exploration of the Ionic Framework.
+
 ## What Tools Are Being Used?
 This guide is using this **hardware**:
 - a Windows computer, so be aware that some command prompts may be different for other OSes.
