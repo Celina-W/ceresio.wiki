@@ -3,7 +3,6 @@
     1. [Adding a Plugin](#AddPlugin)
     2. [Previewing on a Phone](#PhonePreview)
 2. [Barcode Scanner Plugin](#BarcodeScanner)
-3. [Google Maps API Plugin](#MapsAPI)
 
 ## <a name="Introduction"></a>Introduction
 Like the prebuilt [ModalController](https://github.com/Celina-W/Ceresio/wiki/Introduction-to-Coding-in-Ionic#ModalController) code from the Ionic API, Ionic also supports a variety of prebuilt **native** plugins. These can quickly add native functionalities such as camera access to your app. You can find the full list of Ionic Native plugins [here](https://ionicframework.com/docs/native/).
